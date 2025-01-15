@@ -64,6 +64,7 @@ XPATHS_TO_TRY = [
     "//body/div[2]/section[2]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/strong",
     "//body/div[2]/section[2]/div[1]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/strong"
 ]
+
 def main2():
     driver = web_driver()
     for link in tool_link_list:
