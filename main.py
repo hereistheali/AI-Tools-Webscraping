@@ -25,8 +25,8 @@ def web_driver():
 
 # cell no 3:
 base_url = "https://aitoptools.com/ai-tools/"
-# category = ['business-productivity', 'tech-development', 'design-media', 'lifestyle-growth', 'writing-content', 'customer-service', 'chatbot', 'image-generator', 'education', 'writing-assistant']
-category = ['business-productivity', 'tech-development']
+category = ['business-productivity', 'tech-development', 'design-media', 'lifestyle-growth', 'writing-content', 'customer-service', 'chatbot', 'image-generator', 'education', 'writing-assistant']
+# category = ['business-productivity', 'tech-development']
 
 for c in category:
   names_list = []
@@ -43,9 +43,9 @@ for c in category:
     driver = web_driver()
     driver.get(base_url + c)
     print(f"\n\n--------------------  {c} ------------------------\n\n")
-    i = 1
+    # i = 1
     try:
-        while i!=3:
+        while True:
             try:
                 load_more_button = driver.find_element(By.ID, 'loadMore')
                 ActionChains(driver).move_to_element(load_more_button).click(load_more_button).perform()
@@ -53,7 +53,7 @@ for c in category:
             except Exception as e:
                 print("No Load More btn")
                 break
-            i += 1
+            # i += 1
 
         get_names = driver.find_elements(By.XPATH, "//div[@id='ajax-content']/div[@class='col-xs-12 col-sm-6 col-md-4 loop-block']/div[1]/div[2]/div[1]/h2")
         get_descrip = driver.find_elements(By.XPATH, "//div[@class='custom-listing-content']/p")
