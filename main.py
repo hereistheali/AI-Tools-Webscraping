@@ -208,7 +208,7 @@ for c in category:
         'Monthly Visits': monthly_visits_list,
         'Bounce Rate': bounce_rate_list,
         'Visit Duration': visit_duration_list,
-        'Page Per Visit': visit_duration_list,
+        'Page Per Visit': pages_per_visit_list,
         'Country Rank': country_rank_list,
         'Global Rank': global_rank_list
   }
